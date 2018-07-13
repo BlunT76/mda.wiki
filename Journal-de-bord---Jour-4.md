@@ -11,4 +11,4 @@
 * Ajout du numéro de téléphone à l'inscription (mais non obligatoire).
 * Mise en route de la page de profil et accueil. 
 * Modification des tables de la Base de Données (plusieurs fois).
-* **Problème** : Mauvaise conception / modélisation = grosse prise de tête à refaire / modifier les tables dans la BDD. .
+* **Problème** : Mauvaise conception / modélisation = grosse prise de tête à refaire / modifier les tables dans la BDD. 
